@@ -1,0 +1,130 @@
+{
+  "minecraft:arrow": [
+    "skeleton"
+  ],
+  "minecraft:beef": [
+    "cow"
+  ],
+  "minecraft:blaze_rod": [
+    "blaze"
+  ],
+  "minecraft:bone": [
+    "skeleton",
+    "wither_skeleton"
+  ],
+  "minecraft:chicken": [
+    "chicken"
+  ],
+  "minecraft:cod": [
+    "guardian"
+  ],
+  "minecraft:dragon_egg": [
+    "ender_dragon"
+  ],
+  "minecraft:egg": [
+    "chicken"
+  ],
+  "minecraft:emerald": [
+    "villager"
+  ],
+  "minecraft:ender_pearl": [
+    "endermen"
+  ],
+  "minecraft:feather": [
+    "chicken"
+  ],
+  "minecraft:ghast_tear": [
+    "ghast"
+  ],
+  "minecraft:glass_bottle": [
+    "witch"
+  ],
+  "minecraft:glow_ink_sac": [
+    "squid"
+  ],
+  "minecraft:glowstone_dust": [
+    "witch"
+  ],
+  "minecraft:gunpowder": [
+    "ghast",
+    "creeper"
+  ],
+  "minecraft:honeycomb": [
+    "bee"
+  ],
+  "minecraft:ink_sac": [
+    "squid"
+  ],
+  "minecraft:iron_ingot": [
+    "iron_golem"
+  ],
+  "minecraft:leather": [
+    "cow"
+  ],
+  "minecraft:magma_cream": [
+    "magma_cube"
+  ],
+  "minecraft:mutton": [
+    "sheep"
+  ],
+  "minecraft:nether_star": [
+    "wither"
+  ],
+  "minecraft:pink_wool": [
+    "sheep"
+  ],
+  "minecraft:poppy": [
+    "iron_golem"
+  ],
+  "minecraft:porkchop": [
+    "pig"
+  ],
+  "minecraft:prismarine_crystals": [
+    "guardian"
+  ],
+  "minecraft:prismarine_shard": [
+    "guardian"
+  ],
+  "minecraft:redstone": [
+    "witch"
+  ],
+  "minecraft:rotten_flesh": [
+    "zombie"
+  ],
+  "minecraft:slime_ball": [
+    "slime"
+  ],
+  "minecraft:spider_eye": [
+    "spider"
+  ],
+  "minecraft:sponge": [
+    "guardian"
+  ],
+  "minecraft:string": [
+    "spider"
+  ],
+  "minecraft:sugar": [
+    "witch"
+  ],
+  "minecraft:white_wool": [
+    "sheep"
+  ],
+  "minecraft:wither_skeleton_skull": [
+    "wither_skeleton"
+  ],
+  "slimefun:basic_circuit_board": [
+    "iron_golem"
+  ],
+  "slimefun:carbon": [
+    "wither_skeleton"
+  ],
+  "slimefun:compressed_carbon": [
+    "wither"
+  ],
+  "slimefun:end_essence": [
+    "ender_dragon"
+  ],
+  "slimefun:void_dust": [
+    "ender_dragon"
+  ]
+}

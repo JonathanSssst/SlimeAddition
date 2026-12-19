@@ -1,0 +1,40 @@
+SlimeAddition M2 | 2.7.0-alpha.1 | isolated Paper and Fabric
+
+m2-server-build.log
+BUILD SUCCESSFUL in 7s
+
+m2-client-build.log
+Analyzer routes: paging, isolation, legacy and revocation passed
+Analyzer topology: revision reuse, paging, isolation and revocation passed
+BUILD SUCCESSFUL in 5s
+
+lineTopologyTwo/logs/latest.log
+ - GuizhanLibPlugin (Build 62 (git aad97af)), InfinityExpansion (UNOFFICIAL), JustEnoughGuide (2.1.56), M1Fixture (1), Networks (2.1.123), SlimeAdditionBridge (2.7.0-alpha.1), Slimefun (2f2a286-Beta)
+[23:43:19] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25868
+[23:44:24] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:44:30] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=358
+[23:44:30] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4992 sampleUs=31168
+[23:44:32] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4018 sampleUs=3463
+[23:44:34] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4018 sampleUs=3376
+[23:44:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4018 sampleUs=4772
+[23:44:38] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4018 sampleUs=2165
+[23:44:39] [Server thread/INFO]: [M1Fixture] Topology fixture disconnected branch at (3, 65, 8)
+[23:44:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4807 sampleUs=2402
+[23:44:42] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:44:44] [Server thread/INFO]: Stopping server
+[23:44:47] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+TopologyTest-client.log
+	- slimeaddition2 2.7.0-alpha.1
+[23:44:32] [Render thread/INFO] (Minecraft) [STDOUT]: LAB topology devices=[Device[x=7, y=65, z=8, parent=-1, type=CONTROLLER, id=NTW_CONTROLLER, name=网络控制器], Device[x=6, y=65, z=8, parent=0, type=BRIDGE, id=NTW_BRIDGE, name=网桥], Device[x=7, y=65, z=7, parent=0, type=POWER_NODE, id=NTW_CAPACITOR_1, name=网络电容 (1)], Device[x=5, y=65, z=8, parent=1, type=CELL, id=NTW_CELL, name=网络单元], Device[x=6, y=65, z=7, parent=1, type=STORAGE_MONITOR, id=NTW_MONITOR, name=网络监视器], Device[x=6, y=65, z=9, parent=1, type=GRID, id=NTW_GRID, name=网格], Device[x=8, y=65, z=7, parent=2, type=POWER_DISPLAY, id=NTW_POWER_DISPLAY, name=网络电表], Device[x=4, y=65, z=8, parent=3, type=IMPORT, id=NTW_IMPORT, name=网络入口], Device[x=5, y=65, z=7, parent=3, type=INPUT_ONLY_MONITOR, id=NTW_INPUT_ONLY_MONITOR, name=网络监视器（仅输入）], Device[x=5, y=65, z=9, parent=3, type=BRIDGE, id=NTW_BRIDGE, name=网桥], Device[x=3, y=65, z=8, parent=7, type=WIRELESS_TRANSMITTER, id=NTW_NETWORK_WIRELESS_TRANSMITTER, name=网络无线发射器], Device[x=4, y=65, z=7, parent=7, type=EXPORT, id=NTW_EXPORT, name=网络出口], Device[x=4, y=65, z=9, parent=7, type=FLOW_VIEWER, id=NTW_EXPANSION_ITEM_FLOW_VIEWER, name=物品流量查看器], Device[x=5, y=66, z=9, parent=9, type=BRIDGE, id=NTW_BRIDGE, name=网桥], Device[x=2, y=65, z=8, parent=10, type=BRIDGE, id=NTW_BRIDGE, name=网桥], Device[x=3, y=65, z=7, parent=10, type=WIRELESS_RECEIVER, id=NTW_NETWORK_WIRELESS_RECEIVER, name=网络无线接收器]]
+[23:44:32] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot tree dev.slimeaddition.AnalyzerScreen@647b4d00
+[23:44:33] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot collapsed dev.slimeaddition.AnalyzerScreen@647b4d00
+[23:44:33] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot search dev.slimeaddition.AnalyzerScreen@647b4d00
+[23:44:34] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot layer dev.slimeaddition.AnalyzerScreen@647b4d00
+[23:44:35] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot map dev.slimeaddition.AnalyzerScreen@647b4d00
+[23:44:42] [Render thread/INFO] (Minecraft) [STDOUT]: LAB topology after disconnect devices=14
+[23:44:42] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot detached dev.slimeaddition.AnalyzerScreen@647b4d00
+[23:44:42] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot marker null
+[23:44:43] [Render thread/INFO] (Minecraft) [STDOUT]: LAB PASSED topology
+lineTopology shut down, eula=false, online-mode=true
+lineTopologyTwo shut down, eula=false, online-mode=true

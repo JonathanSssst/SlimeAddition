@@ -1,0 +1,149 @@
+SlimeAddition 2.6.0-alpha.1 | 2026-12-17 | Paper + Fabric 1.21.11 | 本机隔离日志摘录
+仅摘录版本、测试断言和测量。使用临时本机账号。夹具、世界与数据库均未打包。
+
+line-build.log
+Analyzer routes: paging, isolation, legacy and revocation passed
+Analyzer sample 4096 rows, 279124 page bytes
+Analyzer transport, expiry, A2/A4 and source isolation passed
+MFHA fixed recipes = 883, hints = 55
+Local JSON fixed recipes = 883
+All catalog targets planned. Targets reaching a cycle = 0
+SlimeAddition 2 planner and persistence checks passed
+BUILD SUCCESSFUL in 23s
+
+line-server-build.log
+BUILD SUCCESSFUL in 3s
+
+ui-client.log
+	- slimeaddition2 2.6.0-alpha.1
+[12:29:00] [Render thread/INFO] (Minecraft) [STDOUT]: SA2 NETWORK ITEM TEST PASSED
+[12:29:10] [Render thread/INFO] (Minecraft) [STDOUT]: SA2 LEDGER UI PASSED
+[12:29:10] [Render thread/INFO] (Minecraft) [STDOUT]: SA2 UI SMOKE PASSED
+BUILD SUCCESSFUL in 1m 16s
+
+lineC/logs/latest.log
+[00:53:16] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (7):
+ - GuizhanLibPlugin (Build 62 (git aad97af)), InfinityExpansion (UNOFFICIAL), JustEnoughGuide (2.1.56), M1Fixture (1), Networks (2.1.123), SlimeAdditionBridge (2.6.0-alpha.1), Slimefun (2f2a286-Beta)
+[00:53:27] [ServerMain/ERROR]: No key layers in MapLike[{}]
+[00:53:31] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25865
+[00:53:32] [Server thread/ERROR]: No key layers in MapLike[{}]
+[00:53:33] [Server thread/ERROR]: No key layers in MapLike[{}]
+[00:53:35] [Server thread/ERROR]: No key layers in MapLike[{}]
+[00:53:45] [Server thread/INFO]: [GuizhanLibPlugin] 已加载备用本地化文件: 1.21
+[00:53:48] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[00:54:07] [Server thread/WARN]: [Slimefun] 检测到没有安装 SlimeGlue (粘液胶), 你将缺失对一些插件的额外保护检查!
+[00:54:38] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[00:54:41] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=3245 canUse=true
+[00:54:43] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[00:54:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=561
+[00:54:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3968 sampleUs=24990
+[00:54:46] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3941 sampleUs=7046
+[00:54:48] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3941 sampleUs=2042
+[00:54:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3941 sampleUs=2330
+[00:54:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3941 sampleUs=2591
+[00:54:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[00:54:53] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[00:54:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=139
+[00:54:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=247 sampleUs=737
+[00:54:55] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=220 sampleUs=520
+[00:54:55] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[00:54:56] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=normal
+[00:54:58] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[00:54:58] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=131
+[00:54:58] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=1288
+[00:55:00] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=1114
+[00:55:01] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[00:55:02] [Server thread/INFO]: Exported 2549 registry records and 2549 items to E:\Dev\SlimeAddition\run\m1\lineC\plugins\SlimeAdditionBridge\recipes.json
+[00:55:37] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[00:55:42] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[00:55:42] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=161
+[00:55:42] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4437 sampleUs=3863
+[00:55:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4410 sampleUs=4071
+[00:55:45] [Server thread/INFO]: [M1Fixture] test furnace canUse=false -> true op=false
+[00:55:46] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4320 sampleUs=3630
+[00:55:48] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4320 sampleUs=1973
+[00:55:50] [Server thread/INFO]: [M1Fixture] powering two test furnaces
+[00:55:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4320 sampleUs=2027
+[00:55:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4320 sampleUs=2171
+[00:55:54] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4320 sampleUs=4240
+[00:55:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4323 sampleUs=1783
+[00:55:59] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=4323 sampleUs=3027
+[00:56:01] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=2587
+[00:56:03] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=10137
+[00:56:05] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=1909
+[00:56:07] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=2450
+[00:56:09] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=3317
+[00:56:11] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=3100
+[00:56:13] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=2484
+[00:56:15] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=2439
+[00:56:17] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=5595
+[00:56:19] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=2655
+[00:56:21] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=4394 sampleUs=1755
+[00:56:22] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[01:17:58] [Server thread/INFO]: Stopping server
+[01:17:58] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+Parsed recipes.json: recipes=2549, itemCount=2549
+
+acceptance-client.log
+	- slimeaddition2 2.6.0-alpha.1
+[00:54:45] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot summary dev.slimeaddition.AnalyzerScreen@3447393a
+[00:54:45] [Render thread/INFO] (Minecraft) [STDOUT]: LAB header Header[session=1, sequence=1, sampledAt=1797440084066, nodes=11, limit=8000, overloaded=false, joules=1000, types={INPUT_ONLY_MONITOR=1, FLOW_VIEWER=1, EXPORT=1, CONTROLLER=1, BRIDGE=1, POWER_DISPLAY=1, STORAGE_MONITOR=1, POWER_NODE=1, IMPORT=1, CELL=1, GRID=1}, stockIssue=, flowStatus=记录关闭, rows=49] issue= rows=49
+[00:54:46] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot nodes dev.slimeaddition.AnalyzerScreen@3447393a
+[00:54:48] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot star dev.slimeaddition.AnalyzerScreen@3447393a
+[00:54:49] [Render thread/INFO] (Minecraft) [STDOUT]: LAB A4 Step[item=minecraft:nether_star, demand=4, available=3, missing=1, batches=0, surplus=0, station=, inputs={}, cycle=false]
+[00:54:50] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot plan dev.slimeaddition.PlannerScreen@2101f223
+[00:54:51] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot wide dev.slimeaddition.AnalyzerScreen@3447393a
+[00:54:54] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot second dev.slimeaddition.AnalyzerScreen@263a4b70
+[00:55:00] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot large dev.slimeaddition.AnalyzerScreen@4776bc5a
+[00:55:01] [Render thread/INFO] (Minecraft) [STDOUT]: LAB PASSED acceptance
+
+LineTest-client.log
+	- slimeaddition2 2.6.0-alpha.1
+[00:55:44] [Render thread/INFO] (Minecraft) [STDOUT]: LAB restricted [Route[role=IMPORT, x=4, y=65, z=8, device=网络入口 (4, 65, 8), detail=输入槽], Route[role=ISSUE, x=4, y=65, z=7, device=网络出口 (4, 65, 7), detail=未放入模板], Route[role=ISSUE, x=4, y=65, z=2, device=网络抓取器 (4, 65, 2), detail=相邻机器未就绪], Route[role=ISSUE, x=4, y=65, z=3, device=网络抓取器 (4, 65, 3), detail=无法确认机器访问权], Route[role=ISSUE, x=4, y=65, z=5, device=网络抓取器 (4, 65, 5), detail=无法确认机器访问权], Route[role=ISSUE, x=3, y=65, z=4, device=网络推送器 (3, 65, 4), detail=无法确认机器访问权], Route[role=ISSUE, x=3, y=65, z=6, device=网络推送器 (3, 65, 6), detail=无法确认机器访问权], Route[role=ISSUE, x=3, y=65, z=7, device=网络推送器 (3, 65, 7), detail=方向未设置], Route[role=ISSUE, x=3, y=65, z=8, device=网络推送器 (3, 65, 8), detail=未放入模板]]
+[00:55:44] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot restricted dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:55:48] [Render thread/INFO] (Minecraft) [STDOUT]: LAB unpowered Header[session=4, sequence=4, sampledAt=1797440148564, nodes=20, limit=8000, overloaded=false, joules=1000, types={BRIDGE=3, PUSHER=4, STORAGE_MONITOR=1, INPUT_ONLY_MONITOR=1, IMPORT=1, POWER_DISPLAY=1, GRID=1, CELL=1, GRABBER=3, FLOW_VIEWER=1, CONTROLLER=1, EXPORT=1, POWER_NODE=1}, stockIssue=, flowStatus=记录关闭, rows=49]  [Route[role=FEED, x=3, y=65, z=4, device=电炉 (3, 65, 3), detail=minecraft:stone], Route[role=RETURN, x=4, y=65, z=3, device=电炉 (3, 65, 3), detail=输出槽], Route[role=FEED, x=3, y=65, z=6, device=电炉 (3, 65, 5), detail=minecraft:cobblestone], Route[role=RETURN, x=4, y=65, z=5, device=电炉 (3, 65, 5), detail=输出槽], Route[role=IMPORT, x=4, y=65, z=8, device=网络入口 (4, 65, 8), detail=输入槽], Route[role=ISSUE, x=4, y=65, z=7, device=网络出口 (4, 65, 7), detail=未放入模板], Route[role=ISSUE, x=4, y=65, z=2, device=网络抓取器 (4, 65, 2), detail=相邻机器未就绪], Route[role=ISSUE, x=3, y=65, z=7, device=网络推送器 (3, 65, 7), detail=方向未设置], Route[role=ISSUE, x=3, y=65, z=8, device=网络推送器 (3, 65, 8), detail=未放入模板]]
+[00:55:49] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot directions dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:55:50] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot issues dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:55:52] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot wide dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:55:53] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot filter dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:56:01] [Render thread/INFO] (Minecraft) [STDOUT]: LAB reroute [Route[role=FEED, x=3, y=65, z=4, device=电炉 (3, 65, 3), detail=minecraft:stone], Route[role=RETURN, x=4, y=65, z=3, device=电炉 (3, 65, 3), detail=输出槽], Route[role=RETURN, x=4, y=65, z=5, device=电炉 (3, 65, 5), detail=输出槽], Route[role=IMPORT, x=4, y=65, z=8, device=网络入口 (4, 65, 8), detail=输入槽], Route[role=ISSUE, x=4, y=65, z=7, device=网络出口 (4, 65, 7), detail=未放入模板], Route[role=ISSUE, x=4, y=65, z=2, device=网络抓取器 (4, 65, 2), detail=相邻机器未就绪], Route[role=ISSUE, x=3, y=65, z=6, device=网络推送器 (3, 65, 6), detail=方向未设置], Route[role=ISSUE, x=3, y=65, z=7, device=网络推送器 (3, 65, 7), detail=方向未设置], Route[role=ISSUE, x=3, y=65, z=8, device=网络推送器 (3, 65, 8), detail=未放入模板]] smooth_stone=1 sequence=10
+[00:56:01] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot product dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:56:02] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot changed dev.slimeaddition.AnalyzerScreen@5be237dc
+[00:56:25] [Render thread/INFO] (Minecraft) [STDOUT]: LAB PASSED line
+
+lineLegacy/logs/latest.log
+[12:25:14] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (7):
+ - GuizhanLibPlugin (Build 62 (git aad97af)), InfinityExpansion (UNOFFICIAL), JustEnoughGuide (2.1.56), M1Fixture (1), Networks (2.1.123), SlimeAdditionBridge (2.5.0-alpha.1), Slimefun (2f2a286-Beta)
+[12:25:25] [ServerMain/ERROR]: No key layers in MapLike[{}]
+[12:25:29] [Server thread/INFO]: Starting Minecraft server on 127.0.0.1:25866
+[12:25:31] [Server thread/ERROR]: No key layers in MapLike[{}]
+[12:25:32] [Server thread/ERROR]: No key layers in MapLike[{}]
+[12:25:33] [Server thread/ERROR]: No key layers in MapLike[{}]
+[12:25:44] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[12:26:03] [Server thread/WARN]: [Slimefun] 检测到没有安装 SlimeGlue (粘液胶), 你将缺失对一些插件的额外保护检查!
+[12:26:30] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[12:26:34] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=6047 canUse=true
+[12:26:36] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[12:26:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=181
+[12:26:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=15041
+[12:26:38] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=7384
+[12:26:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[12:27:18] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[12:27:23] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=DENY id=NTW_CONTROLLER
+[12:27:28] [Server thread/INFO]: Stopping server
+[12:27:35] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+OldBridge-client.log
+	- slimeaddition2 2.6.0-alpha.1
+[12:26:39] [Render thread/INFO] (Minecraft) [STDOUT]: LAB shot fallback dev.slimeaddition.AnalyzerScreen@26ec98ee
+[12:26:40] [Render thread/INFO] (Minecraft) [STDOUT]: LAB PASSED legacy
+
+Restricted-client.log
+	- slimeaddition2 2.6.0-alpha.1
+[12:27:28] [Render thread/INFO] (Minecraft) [STDOUT]: LAB PASSED deny
+
+临时副本关闭后复核
+lineA  eula=false  online-mode=true  server-ip=127.0.0.1  enable-rcon=false  enable-query=false
+lineB  eula=false  online-mode=true  server-ip=127.0.0.1  enable-rcon=false  enable-query=false
+lineC  eula=false  online-mode=true  server-ip=127.0.0.1  enable-rcon=false  enable-query=false
+lineLegacy  eula=false  online-mode=true  server-ip=127.0.0.1  enable-rcon=false  enable-query=false

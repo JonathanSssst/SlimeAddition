@@ -1,0 +1,4 @@
+# Only the optional read-only analyzer. /saexport has an independent permission.
+enabled: true
+# Log aggregate lab measurements, never inventory, coordinates or player names.
+debug: false

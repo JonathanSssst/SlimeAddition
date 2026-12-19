@@ -1,0 +1,51 @@
+plugins {
+    id 'fabric-loom' version '1.16.3'
+}
+
+group = 'dev.slimeaddition'
+version = '2.8.3-alpha.1'
+
+sourceSets.main.java.srcDir 'shared/src/main/java'
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings 'net.fabricmc:yarn:1.21.11+build.6:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.19.3'
+    modImplementation fabricApi.module('fabric-key-binding-api-v1', '0.141.6+1.21.11')
+    modImplementation fabricApi.module('fabric-lifecycle-events-v1', '0.141.6+1.21.11')
+    modImplementation fabricApi.module('fabric-events-interaction-v0', '0.141.6+1.21.11')
+    modImplementation fabricApi.module('fabric-screen-api-v1', '0.141.6+1.21.11')
+    modImplementation fabricApi.module('fabric-networking-api-v1', '0.141.6+1.21.11')
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('fabric.mod.json') {
+        expand version: version
+    }
+}
+
+tasks.register('checkPlanner', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.slimeaddition.PlannerCheck'
+}
+
+tasks.named('check') {
+    dependsOn checkPlanner
+}
+
+tasks.named('test') {
+    // PlannerCheck runs through checkPlanner without a test framework.
+    failOnNoDiscoveredTests = false
+}
+

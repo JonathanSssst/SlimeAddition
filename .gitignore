@@ -1,0 +1,10 @@
+.gradle/
+.gradle-home/
+build/
+run/
+
+server-bridge/third-party/
+# Local investigation artifacts
+patch_map_frames.py
+repair_entities.py
+versions_schematics.*

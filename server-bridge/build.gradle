@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+}
+
+group = 'dev.slimeaddition'
+version = '2.7.1-alpha.1'
+
+sourceSets.main.java.srcDir '../shared/src/main/java'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+}
+
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    compileOnly files('../server-bridge/third-party/Slimefun.jar')
+    compileOnly files(findProperty('networksJar') ?: '../run/recipe-server/plugins/NetworksExpansion-2.1.123.jar')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
+
+processResources {
+    inputs.property 'version', version
+    filesMatching('plugin.yml') { expand version: version }
+}

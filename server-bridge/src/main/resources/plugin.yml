@@ -1,0 +1,17 @@
+name: SlimeAdditionBridge
+version: '${version}'
+main: dev.slimeaddition.bridge.SlimeAdditionBridge
+api-version: '1.21'
+depend: [Slimefun]
+softdepend: [Networks]
+commands:
+  saexport:
+    description: Export registered Slimefun recipes for SlimeAddition 2
+    usage: /saexport [path]
+    permission: slimeaddition.bridge.export
+permissions:
+  slimeaddition.bridge.analyze:
+    description: Read accessible Networks controllers with a compatible client
+    default: true
+  slimeaddition.bridge.export:
+    default: op

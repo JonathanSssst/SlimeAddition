@@ -1,0 +1,389 @@
+SlimeAddition 2.5.0-alpha.1 / M0 + M1 / 2026-12-16
+仅保留隔离测试数据。以下为测试与服务端日志摘录，时间沿用 Windows 测试进程本地时钟。
+slimeaddition2-2.5.0-alpha.1.jar  225999 B  SHA256 0F840B6B9CB1231780B585FF3941A9D5EAF4DF41D0448358B691569DEEABA7EB
+slimeaddition2-server-bridge-2.5.0-alpha.1.jar  46231 B  SHA256 5A1E76DD33421A63F1352905559BBA0A121BAD3777F642DC9AB3D37D45FC1A79
+
+[build.log]
+Analyzer sample 4096 rows, 279124 page bytes
+Analyzer transport, expiry, A2/A4 and source isolation passed
+MFHA fixed recipes = 883, hints = 55
+SlimeAddition 2 planner and persistence checks passed
+BUILD SUCCESSFUL in 13s
+
+[bridge.log]
+BUILD SUCCESSFUL in 3s
+
+[m0-client.log]
+LAB real grid read 48 star=3
+LAB real grid read 49 star=3
+LAB display LoreComponent[lines=[empty[siblings=[literal{网络电力: 1000J}[style={color=gray,!bold,!italic,!underlined,!strikethrough,!obfuscated}]]]], styledLines=[empty[style={color=dark_purple,italic}, siblings=[literal{网络电力: 1000J}[style={color=gray,!bold,!italic,!underlined,!strikethrough,!obfuscated}]]]]]
+[System] [CHAT] 物品类型数量: 49
+[System] [CHAT] 累计物品数量: 62
+[System] [CHAT] 累计节点: 11/8000
+LAB PASSED m0
+
+[deny-client.log]
+LAB PASSED deny
+
+[wrong-client.log]
+LAB PASSED wrong
+
+[ui-client.log]
+SA2 NETWORK ITEM TEST PASSED
+SA2 LEDGER UI PASSED
+SA2 UI SMOKE PASSED
+
+[release-client.log]
+LAB header Header[session=1, sequence=1, sampledAt=1797436382185, nodes=11, limit=8000, overloaded=false, joules=1000, types={POWER_DISPLAY=1, BRIDGE=1, CONTROLLER=1, EXPORT=1, FLOW_VIEWER=1, INPUT_ONLY_MONITOR=1, GRID=1, CELL=1, IMPORT=1, POWER_NODE=1, STORAGE_MONITOR=1}, stockIssue=, flowStatus=记录关闭 · 请核对物品流量查看器, rows=49] issue= rows=49
+LAB A4 Step[item=minecraft:nether_star, demand=4, available=3, missing=1, batches=0, surplus=0, station=, inputs={}, cycle=false]
+LAB PASSED release
+
+[PeerOne-client.log]
+LAB header Header[session=4, sequence=2, sampledAt=1797435611817, nodes=11, limit=8000, overloaded=false, joules=1000, types={POWER_DISPLAY=1, STORAGE_MONITOR=1, POWER_NODE=1, IMPORT=1, CELL=1, GRID=1, INPUT_ONLY_MONITOR=1, FLOW_VIEWER=1, EXPORT=1, CONTROLLER=1, BRIDGE=1}, stockIssue=, flowStatus=记录关闭 · 请核对物品流量查看器, rows=49] issue= rows=49
+LAB PASSED watch
+
+[PeerTwo-client.log]
+LAB header Header[session=8, sequence=1, sampledAt=1797435634632, nodes=11, limit=8000, overloaded=false, joules=1000, types={CONTROLLER=1, EXPORT=1, FLOW_VIEWER=1, INPUT_ONLY_MONITOR=1, GRID=1, CELL=1, IMPORT=1, POWER_NODE=1, STORAGE_MONITOR=1, POWER_DISPLAY=1, BRIDGE=1}, stockIssue=, flowStatus=记录关闭 · 请核对物品流量查看器, rows=49] issue= rows=49
+LAB PASSED watch
+
+[SafeSample-client.log]
+LAB header Header[session=12, sequence=1, sampledAt=1797435700634, nodes=11, limit=8000, overloaded=false, joules=1000, types={FLOW_VIEWER=1, EXPORT=1, CONTROLLER=1, BRIDGE=1, POWER_DISPLAY=1, STORAGE_MONITOR=1, POWER_NODE=1, IMPORT=1, CELL=1, GRID=1, INPUT_ONLY_MONITOR=1}, stockIssue=, flowStatus=近 60 秒 · 仅已记录路径, rows=50] issue= rows=50
+LAB fixture Row[id=minecraft:iron_ingot, name=, base=minecraft:iron_ingot, count=0, in=100, out=40]
+LAB fixture Row[id=minecraft:iron_ingot, name=, base=minecraft:iron_ingot, count=0, in=100, out=40]
+LAB PASSED safe
+
+[FlowTest-client.log]
+LAB header Header[session=13, sequence=1, sampledAt=1797435756736, nodes=11, limit=8000, overloaded=false, joules=1000, types={CELL=1, IMPORT=1, POWER_NODE=1, STORAGE_MONITOR=1, POWER_DISPLAY=1, BRIDGE=1, CONTROLLER=1, EXPORT=1, FLOW_VIEWER=1, INPUT_ONLY_MONITOR=1, GRID=1}, stockIssue=, flowStatus=已开启 · 近 60 秒无可用样本, rows=49] issue= rows=49
+LAB sample Header[session=13, sequence=2, sampledAt=1797435758383, nodes=11, limit=8000, overloaded=false, joules=0, types={CELL=1, IMPORT=1, POWER_NODE=1, STORAGE_MONITOR=1, POWER_DISPLAY=1, BRIDGE=1, CONTROLLER=1, EXPORT=1, FLOW_VIEWER=1, INPUT_ONLY_MONITOR=1, GRID=1}, stockIssue=, flowStatus=已开启 · 插件未提供线程安全的记录快照, rows=50] reason=
+LAB sample Header[session=13, sequence=4, sampledAt=1797435762882, nodes=11, limit=8000, overloaded=false, joules=750, types={CELL=1, IMPORT=1, POWER_NODE=1, STORAGE_MONITOR=1, POWER_DISPLAY=1, BRIDGE=1, CONTROLLER=1, EXPORT=1, FLOW_VIEWER=1, INPUT_ONLY_MONITOR=1, GRID=1}, stockIssue=, flowStatus=记录关闭 · 请核对物品流量查看器, rows=50] reason=
+LAB PASSED flow
+
+[BreakTest-client.log]
+LAB header Header[session=14, sequence=1, sampledAt=1797435836034, nodes=11, limit=8000, overloaded=false, joules=750, types={BRIDGE=1, CONTROLLER=1, EXPORT=1, FLOW_VIEWER=1, INPUT_ONLY_MONITOR=1, GRID=1, CELL=1, IMPORT=1, POWER_NODE=1, STORAGE_MONITOR=1, POWER_DISPLAY=1}, stockIssue=, flowStatus=记录关闭 · 请核对物品流量查看器, rows=50] issue= rows=50
+LAB sample null reason=控制器已拆除、更换或卸载
+LAB sample null reason=控制器已拆除、更换或卸载
+LAB PASSED break
+
+[NoNetworks-client.log]
+LAB PASSED absent
+
+[limits-client.log]
+LAB limit Header[session=1, sequence=2, sampledAt=1797436191987, nodes=10, limit=10, overloaded=true, joules=1000, types={GRID=1, INPUT_ONLY_MONITOR=1, CELL=1, FLOW_VIEWER=1, POWER_NODE=1, CONTROLLER=1, BRIDGE=1, IMPORT=1, STORAGE_MONITOR=1, EXPORT=1}, stockIssue=节点达到上限，覆盖不完整, flowStatus=记录关闭 · 请核对物品流量查看器, rows=0] reason=节点达到上限，覆盖不完整
+LAB invalidation 已离开控制器范围 world=ResourceKey[minecraft:dimension / minecraft:overworld]
+LAB invalidation 已切换世界 world=ResourceKey[minecraft:dimension / minecraft:the_nether]
+LAB PASSED limits
+
+[Chunks-client.log]
+LAB before unload Header[session=1, sequence=1, sampledAt=1797436651882, nodes=135, limit=8000, overloaded=false, joules=0, types={BRIDGE=133, CONTROLLER=1, CELL=1}, stockIssue=, flowStatus=记录关闭 · 请核对物品流量查看器, rows=1]
+LAB after unload Header[session=1, sequence=12, sampledAt=1797436674122, nodes=85, limit=8000, overloaded=false, joules=0, types={BRIDGE=84, CONTROLLER=1}, stockIssue=相邻区块未加载，无法核实覆盖范围, flowStatus=记录关闭 · 请核对物品流量查看器, rows=0] reason=相邻区块未加载，无法核实覆盖范围
+LAB PASSED chunk
+
+[bare/logs/latest.log]
+[23:46:33] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:46:33] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=745976067 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:46:34] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=953384031 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:46:34] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1966676979 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:35] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=453104322 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:35] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=557073989 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:36] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=398935309 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:36] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1762208057 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:36] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=3241 canUse=true
+[23:46:37] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=527280276 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:37] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1869510312 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:46:40] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:46:42] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=DENY id=NTW_GRID
+[23:46:46] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=DENY id=NTW_POWER_DISPLAY
+[23:46:50] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=DENY id=NTW_CONTROLLER
+
+[live/logs/latest.log]
+[23:24:08] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[23:24:28] [Server thread/INFO]: Exported 2549 registry records and 2549 items to run/m1\live\plugins\SlimeAdditionBridge\recipes.json
+[23:27:52] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:27:52] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=124455136 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=1 power=0
+[23:27:54] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=223305384 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:27:54] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=602966951 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:27:55] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=1028921834 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:27:55] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=738504447 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:27:56] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=4794 canUse=true
+[23:27:56] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=433796358 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:27:56] [ForkJoinPool.commonPool-worker-4/INFO]: [M1Fixture] root=1048900838 thread=ForkJoinPool.commonPool-worker-4 async=true nodes=11 power=1000
+[23:27:57] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:27:57] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:27:57] [ForkJoinPool.commonPool-worker-4/INFO]: [M1Fixture] root=778286472 thread=ForkJoinPool.commonPool-worker-4 async=true nodes=11 power=1000
+[23:27:57] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=349
+[23:27:57] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=16313
+[23:27:58] [ForkJoinPool.commonPool-worker-4/INFO]: [M1Fixture] root=111569217 thread=ForkJoinPool.commonPool-worker-4 async=true nodes=11 power=1000
+[23:27:59] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=5148
+[23:28:01] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1502
+[23:28:03] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=3057
+[23:28:05] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1272
+[23:28:05] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:28:06] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:28:06] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:28:07] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=588
+[23:28:07] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=548
+[23:28:09] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:28:09] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=normal
+[23:29:38] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:29:43] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:29:43] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:29:43] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=255
+[23:29:43] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3868 sampleUs=2657
+[23:29:44] [Server thread/INFO]: [M1Fixture] controlled iron list=class java.util.ArrayList signed=[50, 50]
+[23:29:45] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3925 sampleUs=3825
+[23:29:47] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3925 sampleUs=2566
+[23:29:49] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3916 sampleUs=1501
+[23:29:51] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3916 sampleUs=1419
+[23:29:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:31:32] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:31:36] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=DENY id=NTW_CONTROLLER
+[23:32:30] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:32:35] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:33:56] [Server thread/INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+[23:33:56] [Server thread/INFO]: ◴ 0.2/0.1/2.3, 0.2/0.1/2.3, 0.2/0.0/10.2
+
+[final/logs/latest.log]
+[23:37:41] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[23:38:30] [Server thread/INFO]: Exported 2549 registry records and 2549 items to run/m1\final\plugins\SlimeAdditionBridge\recipes.json
+[23:38:35] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:38:35] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1500099446 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:38:36] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=625171808 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:36] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=2024721281 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:37] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=437888837 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:37] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1092375992 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:38] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=2047519811 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:38] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1577017088 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:39] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=3941 canUse=true
+[23:38:39] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=905888206 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:39] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1008384404 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:38:41] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:38:41] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:38:41] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=214
+[23:38:41] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=15196
+[23:38:43] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=5123
+[23:38:45] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=2223
+[23:38:47] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=2364
+[23:38:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1578
+[23:38:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:38:51] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:38:51] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:38:51] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=231
+[23:38:51] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=1683
+[23:38:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=442
+[23:38:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:38:54] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=normal
+[23:38:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:38:56] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:38:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=213
+[23:38:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=263 sampleUs=936
+[23:38:58] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=236 sampleUs=514
+[23:38:59] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:05] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:40:10] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:10] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:10] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=187
+[23:40:10] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=7792
+[23:40:12] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=3670
+[23:40:14] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=11047
+[23:40:16] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1510
+[23:40:18] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1245
+[23:40:20] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1441
+[23:40:22] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1785
+[23:40:22] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:23] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:23] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:24] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=538
+[23:40:24] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=1414
+[23:40:26] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1061
+[23:40:27] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:28] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:28] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:28] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=614
+[23:40:28] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=1747
+[23:40:29] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:40:30] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1046
+[23:40:31] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:32] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:32] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:32] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=106
+[23:40:32] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=3691
+[23:40:34] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=2
+[23:40:34] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:34] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=799
+[23:40:34] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=2 rows=49 bytes=7725 sampleUs=2088
+[23:40:35] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=1 watches=1
+[23:40:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1571
+[23:40:37] [Server thread/INFO]: Server tick times (avg/min/max) from last 5s, 10s, 1m:
+[23:40:37] [Server thread/INFO]: ◴ 2.5/1.1/59.5, 3.2/1.1/59.5, 3.3/0.0/126.2
+[23:40:38] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1712
+[23:40:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=4364
+[23:40:43] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1614
+[23:40:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:44] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:45] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=347
+[23:40:45] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=1414
+[23:40:47] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1322
+[23:40:48] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:49] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:49] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:49] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=341
+[23:40:49] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=1103
+[23:40:51] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=958
+[23:40:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:40:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:40:53] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:40:54] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=347
+[23:40:54] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=1082
+[23:40:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=6765
+[23:40:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:41:36] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:41:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:41:40] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:41:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=247
+[23:41:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3929 sampleUs=3933
+[23:41:42] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3902 sampleUs=1368
+[23:41:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3902 sampleUs=1132
+[23:41:46] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3902 sampleUs=1749
+[23:41:48] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1596
+[23:41:49] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:42:31] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:42:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:42:36] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:42:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=617
+[23:42:36] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3868 sampleUs=1810
+[23:42:37] [Server thread/INFO]: [M1Fixture] controlled iron taken=40 list=class java.util.ArrayList signed=[50, 50]
+[23:42:38] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3925 sampleUs=2011
+[23:42:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3925 sampleUs=1219
+[23:42:42] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3916 sampleUs=1199
+[23:42:45] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3916 sampleUs=919
+[23:42:45] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:43:50] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:43:55] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:43:55] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:43:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=342
+[23:43:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3943 sampleUs=2049
+[23:43:58] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=50 bytes=3916 sampleUs=1196
+[23:43:59] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+
+[export/logs/latest.log]
+[23:43:18] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer disabled or Networks unavailable. Export only.
+[23:43:26] [Server thread/INFO]: Exported 2267 registry records and 2267 items to run/m1\export\plugins\SlimeAdditionBridge\recipes.json
+
+[limits/logs/latest.log]
+[23:48:32] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[23:49:43] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:49:44] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1476129396 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:49:44] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=445270826 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=9 power=0
+[23:49:45] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1791712643 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:45] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1528638101 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:45] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=622015817 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:46] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1089234876 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:46] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=590522607 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:47] [Server thread/INFO]: [M1Fixture] reference nodes=10 limit=10 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=3149 canUse=true
+[23:49:47] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=807628996 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:47] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1319746540 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=10 power=1000
+[23:49:49] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:49:49] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:49:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=369
+[23:49:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=315 sampleUs=9805
+[23:49:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=288 sampleUs=583
+[23:49:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:49:53] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:49:53] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:49:54] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=468
+[23:49:54] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=3285
+[23:49:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=776
+[23:49:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:49:59] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:49:59] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:50:00] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=467
+[23:50:00] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=841
+[23:50:02] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=505
+[23:50:02] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+
+[branch/logs/latest.log]
+[23:51:56] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[23:52:56] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:52:56] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=452640439 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:52:56] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=553636956 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:52:57] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1062607921 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:52:57] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1647681036 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:52:58] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1581122447 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:52:59] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1222394617 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:52:59] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=5114 canUse=true
+[23:52:59] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=468801487 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:53:00] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=2083606479 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:53:00] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=810949169 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:53:01] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:53:01] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:53:02] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=373
+[23:53:02] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3876 sampleUs=22624
+[23:53:04] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=3807
+[23:53:06] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1513
+[23:53:08] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=2906
+[23:53:10] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=49 bytes=3849 sampleUs=1481
+[23:53:10] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:53:11] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:53:11] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:53:11] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=537
+[23:53:11] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=1226
+[23:53:13] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:53:14] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=normal
+[23:53:16] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:53:16] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:53:16] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=530
+[23:53:16] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=263 sampleUs=1672
+[23:53:18] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=236 sampleUs=1457
+[23:53:19] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+[23:53:59] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:54:06] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:54:06] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:54:06] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=46
+[23:54:06] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=1794
+[23:54:09] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=1456
+[23:54:11] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=2856
+[23:54:13] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=723
+[23:54:15] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=640
+[23:54:17] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=1255
+[23:54:19] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=778
+[23:54:21] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=646
+[23:54:23] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=684
+[23:54:25] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=943
+[23:54:27] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=799
+[23:54:29] [Server thread/INFO]: [M1Fixture] remote chunk loaded=true
+[23:54:29] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=702
+[23:54:30] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0
+
+[unload/logs/latest.log]
+[23:56:25] [Server thread/INFO]: [SlimeAdditionBridge] Read-only Networks analyzer v1 enabled.
+[23:57:24] [Server thread/INFO]: [M1Fixture] join op=false export=false mode=SURVIVAL
+[23:57:24] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=736019495 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:57:25] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=259755910 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=1 power=0
+[23:57:26] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=95817109 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:57:26] [ForkJoinPool.commonPool-worker-3/INFO]: [M1Fixture] root=839246593 thread=ForkJoinPool.commonPool-worker-3 async=true nodes=11 power=1000
+[23:57:27] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=119402836 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:57:27] [Server thread/INFO]: [M1Fixture] reference nodes=11 limit=8000 cells=1 grids=1 drawers=1 power=1000 items=49 star=3 diamond=null readUs=3279 canUse=true
+[23:57:27] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=518314253 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:57:28] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1550203116 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:57:28] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=1444670309 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:57:29] [ForkJoinPool.commonPool-worker-2/INFO]: [M1Fixture] root=251615240 thread=ForkJoinPool.commonPool-worker-2 async=true nodes=11 power=1000
+[23:57:31] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer pending subscribers=1
+[23:57:31] [Server thread/INFO]: [M1Fixture] click=RIGHT_CLICK_BLOCK hand=HAND use=ALLOW id=NTW_CONTROLLER
+[23:57:31] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer firstMs=271
+[23:57:31] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=255 sampleUs=10232
+[23:57:33] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=1 bytes=228 sampleUs=1855
+[23:57:34] [Server thread/INFO]: [M1Fixture] remote chunk unloaded
+[23:57:35] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=887
+[23:57:38] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=962
+[23:57:40] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=550
+[23:57:42] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=600
+[23:57:44] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=614
+[23:57:46] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=941
+[23:57:48] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=509
+[23:57:50] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=411
+[23:57:52] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=691
+[23:57:54] [Server thread/INFO]: [M1Fixture] remote chunk loaded=false
+[23:57:54] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=1139
+[23:57:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer viewers=1 rows=0 bytes=186 sampleUs=776
+[23:57:56] [Server thread/INFO]: [SlimeAdditionBridge] Analyzer subscribers=0 watches=0

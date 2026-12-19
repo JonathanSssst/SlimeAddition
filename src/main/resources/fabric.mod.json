@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "slimeaddition2",
+  "version": "${version}",
+  "name": "SlimeAddition 2",
+  "icon": "assets/slimeaddition2/icon.png",
+  "description": "Client-side Slimefun production planning",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.slimeaddition.SlimeAdditionClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-key-binding-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-screen-api-v1": "*",
+    "fabric-networking-api-v1": "*",
+    "fabric-events-interaction-v0": "*"
+  }
+}
