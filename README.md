@@ -120,5 +120,7 @@ F8 默认进入「材料树」。首次填写目标和数量，点击「保存 /
 
 ## 项目链接
 
+- [玩家使用指南](docs/USER_GUIDE.md)
+
 - GitHub 源码仓库: https://github.com/JonathanSssst/SlimeAddition
 - GitHub Issues: https://github.com/JonathanSssst/SlimeAddition/issues

@@ -2,13 +2,13 @@
 
 ## Modrinth Links 页面
 
-创建 GitHub 仓库后，将仓库地址填入 Modrinth 的 Links 设置。
+在 Modrinth 的 Links 设置填入对应地址。
 
 - Source code: https://github.com/JonathanSssst/SlimeAddition
 - Issue tracker: https://github.com/JonathanSssst/SlimeAddition/issues
-- Wiki page: 仓库启用 Wiki 后填写 https://github.com/JonathanSssst/SlimeAddition/wiki
+- Wiki page 显示玩家指南，地址为 https://github.com/JonathanSssst/SlimeAddition/blob/main/docs/USER_GUIDE.md
 
-项目使用 GitHub Issues 管理 Bug 和功能建议。Wiki 暂时可以不启用，使用仓库内的 README、docs 和 KNOWLEDGE.md 即可。
+项目使用 GitHub Issues 管理 Bug 和功能建议。玩家指南和源码随同一个分支更新。
 
 ## 创建仓库并推送
 
