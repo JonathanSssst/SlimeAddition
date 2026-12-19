@@ -117,3 +117,8 @@ F8 默认进入「材料树」。首次填写目标和数量，点击「保存 /
 客户端模组只需要安装一个 JAR。把发布包里的 slimeaddition2-*.jar 复制到 Minecraft 实例的 mods 文件夹，确保 Fabric API、Fabric Loader 和 Java 版本符合顶部说明，然后启动游戏按 F8。首次测试建议保留旧版 JAR 作为回退，mods 文件夹里同时只放一个启用的 SlimeAddition 2 JAR。
 
 网络分析需要服主另外安装同版本的 server-bridge JAR 到 Paper 的 plugins 文件夹。没有桥接时，备货、配方、库存总览和网格 F8 采集仍可使用。发布包里的 SHA256SUMS.txt 用于核对下载完整性。
+
+## 项目链接
+
+- GitHub 源码仓库: https://github.com/JonathanSssst/SlimeAddition
+- GitHub Issues: https://github.com/JonathanSssst/SlimeAddition/issues

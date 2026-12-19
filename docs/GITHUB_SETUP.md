@@ -4,9 +4,9 @@
 
 创建 GitHub 仓库后，将仓库地址填入 Modrinth 的 Links 设置。
 
-- Source code: https://github.com/<账号>/SlimeAddition
-- Issue tracker: https://github.com/<账号>/SlimeAddition/issues
-- Wiki page: 仓库启用 Wiki 后填写 https://github.com/<账号>/SlimeAddition/wiki
+- Source code: https://github.com/JonathanSssst/SlimeAddition
+- Issue tracker: https://github.com/JonathanSssst/SlimeAddition/issues
+- Wiki page: 仓库启用 Wiki 后填写 https://github.com/JonathanSssst/SlimeAddition/wiki
 
 项目使用 GitHub Issues 管理 Bug 和功能建议。Wiki 暂时可以不启用，使用仓库内的 README、docs 和 KNOWLEDGE.md 即可。
 
@@ -16,7 +16,7 @@
 
 在本地项目根目录运行:
 
-git remote add origin https://github.com/<账号>/SlimeAddition.git
+git remote add origin https://github.com/JonathanSssst/SlimeAddition.git
 git branch -M main
 git push -u origin main
 
@@ -28,3 +28,4 @@ git push -u origin main
 - 确认 README.md 不含私人服务器地址、玩家 UUID 或库存档案
 - 确认 .gitignore 排除了 run、.gradle、构建产物和第三方插件
 - 在 Actions 中运行构建工作流
+
